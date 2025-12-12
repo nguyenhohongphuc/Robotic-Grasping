@@ -96,10 +96,11 @@ if __name__ == "__main__":
 The final 3D coordinates will be exported to `Submission_3D.csv`.
 
 ## 👥 Contributors
-* Nguyen Ho Quang Khai (@Cocobaut)
-* Ho Hong Phuc Nguyen (@nguyenhohongphuc)
-* Nguyen Tien Minh (@jackntm)
+* Nguyen Ho Quang Khai ([@Cocobaut](https://github.com/Cocobaut))
+* Ho Hong Phuc Nguyen ([@nguyenhohongphuc](https://github.com/nguyenhohongphuc))
+* Nguyen Tien Minh ([@jackntm](https://github.com/jackntm))
 
 ## 📝 License
+
 
 This project is licensed under the [MIT License](LICENSE).
