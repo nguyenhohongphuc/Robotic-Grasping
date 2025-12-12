@@ -32,12 +32,12 @@ Parcel-3D-Localization/
 └── (User must manually add data folders as instructed below)
 ```
 
-## ⚙️ Cài đặt & Chuẩn bị dữ liệu
+## ⚙️ Installation & Data Setup
 
-### 1. Clone và cài đặt thư viện
+### 1. Clone and Install Dependencies
 
 ```bash
-git clone https://github.com/nguyenhohongphuc/Parcel-3D-Localization.git
+git clone [https://github.com/nguyenhohongphuc/Parcel-3D-Localization.git](https://github.com/nguyenhohongphuc/Parcel-3D-Localization.git)
 cd Parcel-3D-Localization
 pip install -r requirements.txt
 ```
@@ -104,3 +104,4 @@ The final 3D coordinates will be exported to `Submission_3D.csv`.
 
 
 This project is licensed under the [MIT License](LICENSE).
+
